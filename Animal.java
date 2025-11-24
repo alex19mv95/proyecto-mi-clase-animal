@@ -75,5 +75,13 @@
         }
     }
     
+    public void imprimirDetalles() {
+        System.out.println("Nombre: " + nombre + "| Presas: " + presas + "| Hambre: " + hambre);
+    }
+    
+    public String estadoDelAnimal() {
+        return "Nombre: " + nombre + "| Presas: " + presas + "| Hambre: " + hambre;
+    }
+    
     
 }
