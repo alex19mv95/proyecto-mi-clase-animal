@@ -60,7 +60,7 @@
      *  Método para aumentar la cantidad de presas que se ha comido el animal
      *  @param nuevaPresa indica la cantidad de nuevas presas que se ha comido el animal
      */
-    public void cantidadDePresas(int nuevaPresa) {
+    public void aumentarPresas(int nuevaPresa) {
         presas = presas + nuevaPresa;
     }
     
@@ -76,11 +76,23 @@
     }
     
     public void imprimirDetalles() {
-        System.out.println("Nombre: " + nombre + "| Presas: " + presas + "| Hambre: " + hambre);
+        String estadoHambre = "";
+        if (hambre){
+            estadoHambre = "Tiene hambre";
+        } else {
+            estadoHambre = "No tiene hambre";
+        }
+        System.out.println("Nombre: " + nombre + "| Presas: " + presas + "| Hambre: " + estadoHambre);
     }
     
     public String estadoDelAnimal() {
-        return "Nombre: " + nombre + "| Presas: " + presas + "| Hambre: " + hambre;
+        String estadoHambre = "";
+        if (hambre){
+            estadoHambre = "Tiene hambre";
+        } else {
+            estadoHambre = "No tiene hambre";
+        }
+        return "Nombre: " + nombre + "| Presas: " + presas + "| Hambre: " + estadoHambre;
     }
     
     
